@@ -27,11 +27,13 @@
 
 ## Featured work
 
-### ClipWise · AI video clipping SaaS
+### [ClipWise](https://github.com/ahtasham0467/ClipWise) · AI video clipping SaaS
 
 Turns long videos into captioned, short-form clips ready to publish. A React + Vite front end talks to a Node.js API that queues every upload with BullMQ on Redis, so heavy work never blocks a request. Python workers cut clips with FFmpeg and caption them with Whisper. Clips publish through the TikTok Content API, Stripe handles tiered subscriptions, and videos live in Cloudflare R2.
 
 `React` `Vite` `Node.js` `BullMQ` `Redis` `FFmpeg` `Whisper AI` `Stripe` `TikTok API` `Cloudflare R2` · Deployed on Vercel and Railway
+
+**[Source code](https://github.com/ahtasham0467/ClipWise)** · **[Architecture walkthrough](https://ahtasham-ai.vercel.app/#projects)**
 
 ### EvoWear · MERN eCommerce
 
@@ -45,7 +47,7 @@ Hands-on Python and AI training applied to web products: consuming AI services t
 
 `Python` `AI APIs` `REST APIs` `Data preprocessing`
 
-> Source code for these projects is private. Walkthroughs, including the ClipWise architecture, are on my **[portfolio](https://ahtasham-ai.vercel.app/#projects)**.
+> ClipWise is open source. EvoWear and the NETSOL work are private, and their walkthroughs are on my **[portfolio](https://ahtasham-ai.vercel.app/#projects)**.
 
 ---
 
